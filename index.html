@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of a Computer Science Engineering student showcasing projects, skills, and achievements.">
+    <title>ABHINIT KUMAR | CS Engineering Student</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Preload critical fonts -->
+    <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
+    <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap)" rel="stylesheet">
+</head>
+<body data-theme="dark">
+    <!-- ===================== NAVIGATION ===================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+          <a href="#hero" class="nav-logo">
+    <span class="logo-text">💻 ABHINIT.dev</span>
+</a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#hero" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <!-- Theme Toggle -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <span class="theme-icon sun">☀️</span>
+                    <span class="theme-icon moon">🌙</span>
+                </button>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-effects">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        
+        <div class="container hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting reveal-item">Hello, I'm</p>
+                <h1 class="hero-name reveal-item">ABHINIT KUMAR</h1>
+                <div class="hero-role reveal-item">
+                    <span class="role-prefix">A </span>
+                    <span class="typing-text" id="typing-text"></span>
+                    <span class="typing-cursor">|</span>
+                </div>
+                <p class="hero-description reveal-item">
+                    Passionate Computer Science Engineering student specializing in 
+                    full-stack development, blockchain technology, and artificial intelligence.
+                    Building innovative solutions that make a difference.
+                </p>
+                <div class="hero-cta reveal-item">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View My Work</span>
+                        <span class="btn-icon">→</span>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Get In Touch</span>
+                    </a>
+                </div>
+                <div class="hero-stats reveal-item">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="9">0</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="8">0</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="5">0</span>
+                        <span class="stat-label">Internships</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image reveal-item">
+    <div class="image-wrapper">
+        <div class="image-border"></div>
+
+        <div class="profile-img-placeholder">
+            <img src="new.jpg" alt="Profile Picture" class="profile-img">
+        </div>
+
+    </div>
+</div>
+                    <!-- Status Badge -->
+                    <div class="status-badge">
+                        <span class="status-dot"></span>
+                        <span>Open to opportunities</span>
+                    </div>
+                </div>
+                <!-- Floating Tech Icons -->
+                <div class="floating-icons">
+                    <div class="float-icon icon-1">⚛️</div>
+                    <div class="float-icon icon-2">🐍</div>
+                    <div class="float-icon icon-3">☕</div>
+                    <div class="float-icon icon-4">🔗</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <span class="scroll-text">Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header reveal-item">
+                <span class="section-tag">Introduction</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image reveal-item">
+                    <div class="glass-card about-card">
+                        <div class="code-window">
+                            <div class="window-header">
+                                <div class="window-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <span class="window-title">about_me.json</span>
+                            </div>
+                            <pre class="code-content">
+<code>{
+  <span class="key">"name"</span>: <span class="string">"ABHINIT KUMAR"</span>,
+  <span class="key">"role"</span>: <span class="string">"CS Engineering Student"</span>,
+  <span class="key">"location"</span>: <span class="string">"UNIVERSITY OF KALYANI"</span>,
+  <span class="key">"interests"</span>: [
+    <span class="string">"java"</span>,
+    <span class="string">"AI/ML"</span>,
+    <span class="string">"Full-Stack Dev"</span>
+  ],
+  <span class="key">"currentFocus"</span>: <span class="string">"Building scalable solutions"</span>,
+  <span class="key">"isHireable"</span>: <span class="boolean">true</span>
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-text reveal-item">
+                    <h3>Turning Ideas Into Reality</h3>
+                    <p>
+                        I'm a final-year information technology Engineering student with a deep passion for 
+                        creating innovative software solutions. My journey in tech started with curiosity 
+                        about how things work, and has evolved into a commitment to building applications 
+                        that solve real-world problems.
+                    </p>
+                    <p>
+                        With hands-on experience in full-stack development, blockchain technology, and 
+                        artificial intelligence, I bring a diverse skill set to every project. I believe 
+                        in writing clean, maintainable code and creating user experiences that delight.
+                    </p>
+                    <p>
+                        When I'm not coding, you'll find me exploring new technologies, contributing to 
+                        open-source projects, or mentoring fellow students in programming fundamentals.
+                    </p>
+                    
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🎯</span>
+                            <div>
+                                <strong>Problem Solver</strong>
+                                <span>Analytical thinking & creative solutions</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🚀</span>
+                            <div>
+                                <strong>Fast Learner</strong>
+                                <span>Always adapting to new technologies</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🤝</span>
+                            <div>
+                                <strong>Team Player</strong>
+                                <span>Collaborative and communicative</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== EDUCATION SECTION ===================== -->
+    <section class="section education" id="education">
+        <div class="container">
+            <div class="section-header reveal-item">
+                <span class="section-tag">Academic Journey</span>
+                <h2 class="section-title">Education</h2>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item reveal-item">
+                    <div class="timeline-marker">
+                        <span class="marker-dot"></span>
+                        <span class="marker-line"></span>
+                    </div>
+                    <div class="glass-card timeline-content">
+                        <div class="timeline-badge">2023 - 2027</div>
+                        <h3 class="timeline-title">Bachelor of Technology in INFORMATION Technologies</h3>
+                        <p class="timeline-subtitle">KALYANI University</p>
+                        <p class="timeline-description">
+                             Graduated with honors. Active participant in Computer Science Club and 
+                            Robotics Team. Led the school's first hackathon event.
+                        </p>
+                        <div class="timeline-details">
+                            <span class="detail-item">
+                                <span class="detail-icon">📊</span>
+                                CGPA: 8/10
+                            </span>
+                            <span class="detail-item">
+                                <span class="detail-icon">🏆</span>
+                                Dean's List
+                            </span>
+                            <span class="detail-item">
+                                <span class="detail-icon">📚</span>
+                                CS Major
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item reveal-item">
+                    <div class="timeline-marker">
+                        <span class="marker-dot"></span>
+                        <span class="marker-line"></span>
+                    </div>
+                    <div class="glass-card timeline-content">
+                        <div class="timeline-badge">2020 - 2022</div>
+                        <h3 class="timeline-title">National High School</h3>
+                        <p class="timeline-subtitle">National High School</p>
+                        <p class="timeline-description">
+                    Completed Higher Secondary Education with Computer Science as a major subject. Developed a strong
+                     foundation in programming, problem-solving, database concepts, and computer fundamentals. 
+                     Actively participated in academic activities and technology-related projects.
+                        </p>
+                        <div class="timeline-details">
+                            <span class="detail-item">
+                                <span class="detail-icon">⭐</span>
+                                deep thinking 
+                            </span>
+                            <span class="detail-item">
+                                <span class="detail-icon">🤖</span>
+                                Robotics Captain
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SKILLS SECTION ===================== -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header reveal-item">
+                <span class="section-tag">My Expertise</span>
+                <h2 class="section-title">Technical Skills</h2>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="glass-card skill-category reveal-item">
+                    <div class="category-header">
+                        <span class="category-icon">💻</span>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Java</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        <!-- <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Solidity</span>
+                                <span class="skill-percentage">80%</span>
+                            </div> -->
+                            <!-- <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div> -->
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">C++</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Frontend Development -->
+                <div class="glass-card skill-category reveal-item">
+                    <div class="category-header">
+                        <span class="category-icon">🎨</span>
+                        <h3>Frontend Development</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">React.js</span>
+                                <span class="skill-percentage">50%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML5/CSS3</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Tailwind CSS</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Next.js</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Backend Development -->
+                <div class="glass-card skill-category reveal-item">
+                    <div class="category-header">
+                        <span class="category-icon">⚙️</span>
+                        <h3>Backend Development</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Node.js</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="88"></div>
+                            </div>
+                        </div>
+                        <!-- <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Django/Flask</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div> -->
+                     
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">MongoDB</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tools & Technologies -->
+                <div class="glass-card skill-category reveal-item">
+                    <div class="category-header">
+                        <span class="category-icon">🛠️</span>
+                        <h3>Tools & Technologies</h3>
+                    </div>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">AWS</span>
+                        <span class="skill-tag">Linux</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">GraphQL</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">CI/CD</span>
+                        <span class="skill-tag">Ethereum</span>
+                        <span class="skill-tag">Web3.js</span>
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">OpenAI API</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PROJECTS SECTION ===================== -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header reveal-item">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1: Blockchain Certificate Verification -->
+                <!-- <article class="glass-card project-card reveal-item">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <span class="project-emoji">🔗</span>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View project">
+                                <span>View Project</span>
+                            </a>
+                            <a href="#" class="project-link secondary" aria-label="View code">
+                                <span>Source Code</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Blockchain</span>
+                            <span class="tag">Solidity</span>
+                            <span class="tag">React</span>
+                        </div>
+                        <h3 class="project-title">Blockchain Certificate Verification System</h3>
+                        <p class="project-description">
+                            A decentralized application for issuing and verifying academic certificates 
+                            using Ethereum blockchain. Features smart contracts for immutable record-keeping 
+                            and a React frontend for seamless user interaction.
+                        </p>
+                        <div class="project-features">
+                            <span>✓ Smart Contracts</span>
+                            <span>✓ IPFS Storage</span>
+                            <span>✓ MetaMask Integration</span>
+                        </div>
+                    </div>
+                </article> -->
+                
+                <!-- Project 2: Hostel Management System -->
+                <article class="glass-card project-card reveal-item">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <span class="project-emoji">🏠</span>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View project">
+                                <span>View Project</span>
+                            </a>
+                            <a href="#" class="project-link secondary" aria-label="View code">
+                                <span>Source Code</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">Express</span>
+                        </div>
+                        <h3 class="project-title">Hostel Management System</h3>
+                        <p class="project-description">
+                            A comprehensive web application for managing hostel operations including 
+                            room allocation, fee management, complaint tracking, and visitor logs. 
+                            Used by 500+ students daily.
+                        </p>
+                        <div class="project-features">
+                            <span>✓ Role-based Access</span>
+                            <span>✓ Real-time Updates</span>
+                            <span>✓ Report Generation</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Project 3: Student Enrollment System -->
+                <!-- <article class="glass-card project-card reveal-item">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <span class="project-emoji">📚</span>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View project">
+                                <span>View Project</span>
+                            </a>
+                            <a href="#" class="project-link secondary" aria-label="View code">
+                                <span>Source Code</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Django</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">REST API</span>
+                        </div>
+                        <h3 class="project-title">Student Enrollment System</h3>
+                        <p class="project-description">
+                            An automated enrollment platform that streamlines student registration, 
+                            course selection, and payment processing. Features email notifications 
+                            and real-time seat availability tracking.
+                        </p>
+                        <div class="project-features">
+                            <span>✓ Payment Gateway</span>
+                            <span>✓ Email Automation</span>
+                            <span>✓ Analytics Dashboard</span>
+                        </div>
+                    </div>
+                </article> -->
+                
+                <!-- Project 4: AI Study Assistant -->
+                <!-- <article class="glass-card project-card reveal-item">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <span class="project-emoji">🤖</span>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View project">
+                                <span>View Project</span>
+                            </a>
+                            <a href="#" class="project-link secondary" aria-label="View code">
+                                <span>Source Code</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">OpenAI</span>
+                            <span class="tag">LangChain</span>
+                        </div>
+                        <h3 class="project-title">AI Study Assistant</h3>
+                        <p class="project-description">
+                            An intelligent chatbot that helps students with their studies by answering 
+                            questions, explaining concepts, and generating practice problems. Built 
+                            with GPT-4 API and custom knowledge base.
+                        </p>
+                        <div class="project-features">
+                            <span>✓ RAG Implementation</span>
+                            <span>✓ Voice Input</span>
+                            <span>✓ Progress Tracking</span>
+                        </div>
+                    </div>
+                </article> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CERTIFICATIONS SECTION ===================== -->
+    <section class="section certifications" id="certifications">
+        <div class="container">
+            <div class="section-header reveal-item">
+                <span class="section-tag">Achievements</span>
+                <h2 class="section-title">Certifications</h2>
+            </div>
+            
+            <!-- <div class="certifications-grid">
+                <div class="glass-card cert-card reveal-item">
+                    <div class="cert-icon">🎖️</div>
+                    <div class="cert-content">
+                        <h3>AWS Certified Cloud Practitioner</h3>
+                        <p>Amazon Web Services</p>
+                        <span class="cert-date">2025</span>
+                    </div>
+                </div> -->
+                
+                <!-- <div class="glass-card cert-card reveal-item">
+                    <div class="cert-icon">🏅</div>
+                    <div class="cert-content">
+                        <h3>Meta Frontend Developer</h3>
+                        <p>Meta (Coursera)</p>
+                        <span class="cert-date">2025</span>
+                    </div>
+                </div> -->
+                
+                <!-- <div class="glass-card cert-card reveal-item">
+                    <div class="cert-icon">🎯</div>
+                    <div class="cert-content">
+                        <h3>Google Data Analytics</h3>
+                        <p>Google (Coursera)</p>
+                        <span class="cert-date">2024</span>
+                    </div>
+                </div>
+                 -->
+                <!-- <div class="glass-card cert-card reveal-item">
+                    <div class="cert-icon">⚡</div>
+                    <div class="cert-content">
+                        <h3>Blockchain Developer Certification</h3>
+                        <p>Blockchain Council</p>
+                        <span class="cert-date">2024</span>
+                    </div>
+                </div> -->
+                
+                <div class="glass-card cert-card reveal-item">
+                    <div class="cert-icon">🧠</div>
+                    <div class="cert-content">
+                        <h3>Deep Learning Specialization</h3>
+                        <p>DeepLearning.AI (Coursera)</p>
+                        <span class="cert-date">2024</span>
+                    </div>
+                </div>
+                
+                <div class="glass-card cert-card reveal-item">
+                    <div class="cert-icon">🔐</div>
+                    <div class="cert-content">
+                        <h3>Cybersecurity Fundamentals</h3>
+                        <p>IBM (Coursera)</p>
+                        <span class="cert-date">2023</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Resume Download -->
+       <div class="resume-section reveal-item">
+    <div class="glass-card resume-card">
+        <div class="resume-content">
+            <h3>Want to know more?</h3>
+            <p>Download my resume for a complete overview of my experience, skills, and achievements.</p>
+        </div>
+
+        <a href="abhinitresume.pdf"
+           class="btn btn-primary resume-btn"
+           download>
+            <span class="btn-icon">📄</span>
+            <span>Download Resume</span>
+        </a>
+    </div>
+</div>
+    </section>
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header reveal-item">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info reveal-item">
+                    <h3>Let's work together</h3>
+                    <p>
+                        I'm currently looking for internship opportunities and I'm always open to 
+                        discussing new projects, creative ideas, or opportunities to be part of 
+                        your vision.
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <strong>Email</strong>
+                                <a href="mailto:abhipersonal070@email.com">abhipersonal070@email.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <strong>Location</strong>
+                                <span>kalyani nadia 741235</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💼</span>
+                            <div>
+                                <strong>Availability</strong>
+                                <span>Open to opportunities</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://github.com/Abhi8790652" class="social-link" aria-label="GitHub">
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abhinit-kumar-406917220?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="social-link" aria-label="LinkedIn">
+                            <span>LinkedIn</span>
+                        </a>
+                            <a href="https://www.instagram.com/abhi_7nit/" class="social-link" aria-label="Twitter">
+                            <span>instagram</span>
+                        <a href="https://x.com/ak0978096" class="social-link" aria-label="Twitter">
+                            <span>Twitter</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper reveal-item">
+    <form
+        action="https://formspree.io/f/xdavdpew"
+        method="POST"
+        class="glass-card contact-form"
+    >
+
+        <input type="hidden" name="_subject" value="New Portfolio Contact Form Submission">
+
+        <div class="form-group">
+            <label for="name">Full Name</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="John Doe"
+                required
+            >
+            <span class="error-message" id="name-error"></span>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="john@example.com"
+                required
+            >
+            <span class="error-message" id="email-error"></span>
+        </div>
+
+        <div class="form-group">
+            <label for="subject">Subject</label>
+            <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Project Discussion"
+                required
+            >
+            <span class="error-message" id="subject-error"></span>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Tell me about your project..."
+                required
+            ></textarea>
+            <span class="error-message" id="message-error"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary submit-btn">
+            <span>Send Message</span>
+            <span class="btn-icon">→</span>
+        </button>
+
+        <div class="form-status" id="form-status"></div>
+
+    </form>
+</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#hero" class="footer-logo">
+                        <span class="logo-bracket">&lt;</span>
+                        <span class="logo-text">ABHINIT KUMAR</span>
+                        <span class="logo-bracket">/&gt;</span>
+                    </a>
+                    <p>Building the future, one line of code at a time.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navigation</h4>
+                        <a href="#about">About</a>
+                        <a href="#skills">Skills</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+              <div class="footer-column">
+    <h4>Social</h4>
+
+    <a href="https://github.com/Abhi8790652" target="_blank">
+        GitHub
+    </a>
+
+    <a href="https://www.linkedin.com/in/abhinit-kumar-406917220?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+        LinkedIn
+    </a>
+
+    <a href="https://www.instagram.com/abhi_7nit/" target="_blank">
+        Instagram
+    </a>
+
+    <a href="mailto:abhipersonal070@gmail.com">
+        Email
+    </a>
+</div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 ABHINIT KUMAR. All rights reserved.</p>
+                <p>Designed & Built with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== BACK TO TOP BUTTON ===================== -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <span>↑</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
